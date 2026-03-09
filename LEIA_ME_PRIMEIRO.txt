@@ -1,0 +1,204 @@
+================================================================================
+    COMPILADOR CalcLang 2.0 - ANÁLISE E TRADUÇÃO DE CÓDIGO
+================================================================================
+
+Bem-vindo ao Compilador CalcLang 2.0!
+
+Este é um compilador completo implementado em Python, demonstrando as quatro
+fases principais de compilação:
+
+    1. ANÁLISE LÉXICA (Lexer)
+    2. ANÁLISE SINTÁTICA (Parser)
+    3. ANÁLISE SEMÂNTICA (Semantic + Tabela de Símbolos)
+    4. GERAÇÃO DE CÓDIGO PYTHON (Translator)
+
+================================================================================
+INÍCIO RÁPIDO (5 minutos)
+================================================================================
+
+1. TESTAR O COMPILADOR:
+
+   python3 main.py entrada.calc
+
+   Isso irá:
+   - Compilar o arquivo entrada.calc
+   - Gerar o arquivo saida.py
+   - Mostrar todas as fases da compilação
+
+2. EXECUTAR CÓDIGO GERADO:
+
+   python3 saida.py
+
+   Isso executa o código Python gerado pelo compilador
+
+3. TESTAR COM ERRO:
+
+   python3 main.py teste_erro.calc
+
+   Veja como o compilador detecta e reporta erros semânticos
+
+================================================================================
+ESTRUTURA DO PROJETO
+================================================================================
+
+CÓDIGO FONTE (Módulos do Compilador):
+  ✓ lexer.py       - Análise Léxica (tokenização)
+  ✓ parser.py      - Análise Sintática (gramática + AST)
+  ✓ semantic.py    - Análise Semântica (tabela de símbolos)
+  ✓ translator.py  - Geração de Código Python
+  ✓ main.py        - Programa Principal (integra tudo)
+
+ARQUIVOS DE TESTE:
+  ✓ entrada.calc          - Exemplo de código válido
+  ✓ teste_erro.calc       - Teste com erro semântico
+  ✓ teste_completo.calc   - Teste completo de funcionalidades
+  ✓ testar_tudo.sh        - Script de testes automatizados
+
+DOCUMENTAÇÃO:
+  ✓ README.md                    - Guia de uso
+  ✓ APRESENTACAO.md              - Documentação técnica completa
+  ✓ RESPOSTAS_CONCEITUAIS.md     - Respostas detalhadas às perguntas
+  ✓ INDICE.md                    - Índice de toda documentação
+
+================================================================================
+PRÓXIMOS PASSOS
+================================================================================
+
+PASSO 1: Leia o README.md
+   - Entenda a sintaxe da linguagem CalcLang 2.0
+   - Aprenda a usar o compilador
+   - Veja exemplos práticos
+
+   Comando: cat README.md
+
+PASSO 2: Execute e teste
+   - Execute o compilador com exemplos
+   - Veja os resultados de cada fase
+   - Execute o código gerado
+
+   Comando: python3 main.py entrada.calc
+
+PASSO 3: Estude a implementação
+   - Leia APRESENTACAO.md para entender arquitetura
+   - Explore o código fonte de cada módulo
+   - Entenda as estruturas de dados utilizadas
+
+   Comando: cat APRESENTACAO.md
+
+PASSO 4: Explore os conceitos
+   - Leia RESPOSTAS_CONCEITUAIS.md
+   - Entenda como compiladores funcionam
+   - Veja exemplos avançados
+
+   Comando: cat RESPOSTAS_CONCEITUAIS.md
+
+================================================================================
+COMANDOS ÚTEIS
+================================================================================
+
+# Compilar arquivo
+python3 main.py entrada.calc
+
+# Compilar especificando saída
+python3 main.py entrada.calc meu_programa.py
+
+# Modo silencioso (apenas erros)
+python3 main.py entrada.calc -q
+
+# Executar testes automatizados
+./testar_tudo.sh
+
+# Ver ajuda
+python3 main.py --help
+
+# Testar módulos individuais
+python3 lexer.py
+python3 parser.py
+python3 semantic.py
+python3 translator.py
+
+================================================================================
+SINTAXE DA LINGUAGEM CalcLang 2.0 (RESUMO)
+================================================================================
+
+DECLARAÇÃO DE VARIÁVEL:
+  SET nome numero
+  Exemplo: SET a 10
+
+OPERAÇÕES ARITMÉTICAS:
+  ADD operando1 operando2
+  SUB operando1 operando2
+  MUL operando1 operando2
+  DIV operando1 operando2
+  Exemplo: ADD a b
+
+IMPRESSÃO:
+  PRINT variavel
+  Exemplo: PRINT a
+
+COMENTÁRIOS:
+  # Este é um comentário
+
+EXEMPLO COMPLETO:
+  # Programa simples
+  SET a 10
+  SET b 5
+  ADD a b        # Imprime 15
+  PRINT a        # Imprime 10
+
+================================================================================
+PERGUNTAS CONCEITUAIS
+================================================================================
+
+As respostas detalhadas estão em RESPOSTAS_CONCEITUAIS.md:
+
+a) Em qual fase do compilador ocorre a verificação de variável não declarada?
+   → Resposta: Análise Semântica
+
+b) Qual a diferença entre erro sintático e erro semântico?
+   → Ver RESPOSTAS_CONCEITUAIS.md seção b)
+
+c) Qual o papel da tabela de símbolos em compiladores reais?
+   → Ver RESPOSTAS_CONCEITUAIS.md seção c)
+
+d) Como o projeto precisaria evoluir para suportar escopo?
+   → Ver RESPOSTAS_CONCEITUAIS.md seção d)
+
+================================================================================
+SUPORTE E AJUDA
+================================================================================
+
+Para dúvidas sobre USO:
+  → Leia README.md
+
+Para dúvidas TÉCNICAS:
+  → Leia APRESENTACAO.md
+
+Para dúvidas CONCEITUAIS:
+  → Leia RESPOSTAS_CONCEITUAIS.md
+
+Para NAVEGAÇÃO:
+  → Leia INDICE.md
+
+================================================================================
+INFORMAÇÕES DO PROJETO
+================================================================================
+
+Nome: Compilador CalcLang 2.0
+Objetivo: Demonstrar fases de compilação (Léxica, Sintática, Semântica, Geração)
+Linguagem fonte: CalcLang 2.0 (fictícia)
+Linguagem alvo: Python 3
+Total de código: ~1150 linhas
+Total de documentação: ~1500 linhas
+
+================================================================================
+COMEÇE AGORA!
+================================================================================
+
+1. Abra um terminal nesta pasta
+2. Execute: python3 main.py entrada.calc
+3. Execute: python3 saida.py
+4. Leia: cat README.md
+
+
+================================================================================
