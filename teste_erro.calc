@@ -1,0 +1,5 @@
+# Teste de erro semântico
+# Este programa possui variável não declarada
+
+ADD a 10
+PRINT a

@@ -1,0 +1,16 @@
+# Programa de exemplo em CalcLang 2.0
+# Este programa demonstra todas as funcionalidades da linguagem
+
+# Declaração de variáveis
+SET a 10
+SET b 5
+
+# Operações aritméticas
+ADD a b
+SUB a 3
+MUL b 2
+DIV a b
+
+# Impressão de resultados
+PRINT a
+PRINT b

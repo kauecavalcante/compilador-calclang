@@ -1,0 +1,27 @@
+# Teste completo do compilador CalcLang 2.0
+# Demonstra todas as operações e funcionalidades
+
+# Declaração de múltiplas variáveis
+SET x 100
+SET y 50
+SET z 25
+
+# Operações com variáveis
+ADD x y
+SUB x z
+MUL y z
+DIV x z
+
+# Operações com números literais
+ADD x 10
+SUB y 5
+MUL z 2
+
+# Operações mistas (variável + número)
+ADD x 15
+MUL y 3
+
+# Impressão dos resultados
+PRINT x
+PRINT y
+PRINT z
