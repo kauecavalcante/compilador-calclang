@@ -1,0 +1,25 @@
+# Arquivos Python gerados
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Arquivos de saída do compilador
+saida.py
+resultado*.py
+output*.py
+
+# Arquivos de teste temporários
+teste_div_zero.calc
+teste_redecl.calc
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
